@@ -44,3 +44,34 @@
 [data-theme='dark'] [class*='text-navy'], [data-theme='dark'] [class*='text-[#1'], [data-theme='dark'] [class*='text-[#2'], [data-theme='dark'] [class*='text-[#3'], [data-theme='dark'] [class*='text-[#4'], [data-theme='dark'] [class*='text-[#5'], [data-theme='dark'] [class*='text-[#6'], [data-theme='dark'] [class*='text-slate'] { color: #d5dbe5; }
 [data-theme='dark'] [class*='border-[#'] { border-color: #2d3646; }
 [data-theme='dark'] [class~='bg-[#dfb772]'] { color: #16243a; }
+
+/* ===== Telegram uslubi ===== */
+:root { --font-display: 'DM Sans', sans-serif; --color-paper: #eef2f6; --color-navy: #17212b; }
+header, [class*='bg-[#0a172a]'], [class*='bg-[#0b182b]'], [class*='bg-[#0c182b]'], [class~='bg-navy'] { background-color: #17212b !important; }
+[class~='bg-[#dfb772]'] { background-color: #2aabee !important; color: #fff !important; border-color: #2aabee !important; }
+[class~='text-[#dfb772]'], [class*='text-[#e'][class*='c'], [class*='text-[#f0c'], header [class*='text-[#'] { color: #64c8f5 !important; }
+[class~='text-[#805920]'], [class~='text-[#8b632b]'], [class~='text-[#9a7137]'] { color: #168acd !important; }
+h1, h1 *, h2 { font-style: normal !important; letter-spacing: -0.02em; }
+button, input, select { border-radius: 14px !important; }
+button, select, input:not([type='radio']):not([type='checkbox']) { min-height: 44px; }
+input, select { font-size: 16px !important; }
+[class*='rounded-xl'], [class*='rounded-2xl'] { border-radius: 20px !important; }
+button:active { transform: scale(0.97); }
+img { max-width: 100%; }
+
+@media (max-width: 640px) {
+  body { overflow-x: hidden; }
+  h1 { font-size: 2.5rem !important; line-height: 1.1 !important; }
+  h2 { font-size: 1.75rem !important; line-height: 1.2 !important; }
+  main button[class*='bg-[#dfb772]'] { width: 100%; }
+}
+
+h1 em, h1 span { color: #64c8f5 !important; }
+input[type='radio'], input[type='checkbox'] { accent-color: #2aabee; }
+
+@media (max-width: 480px) {
+  header span[class*='tracking'] { font-size: 0.9rem !important; letter-spacing: 0.08em !important; }
+  header [data-no-translate] { gap: 4px; }
+  header select, header button { min-width: 0; padding-left: 6px !important; padding-right: 6px !important; }
+  main [class*='grid-cols-2']:has(select) { grid-template-columns: 1fr !important; }
+}
